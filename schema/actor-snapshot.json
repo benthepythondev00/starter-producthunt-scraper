@@ -1,0 +1,34 @@
+{
+  "actor": {
+    "id": "tmc6WDXGuL1aWXXSf",
+    "fullName": "benthepythondev/producthunt-scraper",
+    "title": "🚀 Product Hunt Scraper - Daily & Trending Launches",
+    "url": "https://apify.com/benthepythondev/producthunt-scraper"
+  },
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 0.00005,
+      "BRONZE": 0.000045,
+      "SILVER": 0.0000425,
+      "GOLD": 0.00004,
+      "PLATINUM": 0.0000375,
+      "DIAMOND": 0.000035
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.002,
+      "BRONZE": 0.0018,
+      "SILVER": 0.0017,
+      "GOLD": 0.0016,
+      "PLATINUM": 0.0015,
+      "DIAMOND": 0.0014
+    }
+  },
+  "sampleRun": {
+    "runId": "Jrx89RRsftiyV1eKi",
+    "datasetId": "JuyPEO1dgychyvRVf",
+    "startedAt": "2026-12-16T01:33:21.157Z",
+    "buildNumber": "1.0.10",
+    "status": "SUCCEEDED"
+  },
+  "verifiedAt": "2026-12-16"
+}

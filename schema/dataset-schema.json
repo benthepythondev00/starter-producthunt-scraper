@@ -1,0 +1,57 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "name",
+          "product_hunt_url",
+          "tagline",
+          "upvotes",
+          "comments_count",
+          "reviews_count",
+          "hunter_name",
+          "featured"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "name": {
+            "label": "Name",
+            "format": "text"
+          },
+          "product_hunt_url": {
+            "label": "Product Hunt Url",
+            "format": "link"
+          },
+          "tagline": {
+            "label": "Tagline",
+            "format": "text"
+          },
+          "upvotes": {
+            "label": "Upvotes",
+            "format": "number"
+          },
+          "comments_count": {
+            "label": "Comments Count",
+            "format": "number"
+          },
+          "reviews_count": {
+            "label": "Reviews Count",
+            "format": "number"
+          },
+          "hunter_name": {
+            "label": "Hunter Name",
+            "format": "text"
+          },
+          "featured": {
+            "label": "Featured",
+            "format": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

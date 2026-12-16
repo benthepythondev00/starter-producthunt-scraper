@@ -1,0 +1,61 @@
+{
+  "title": "Product Hunt Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "scrapeMode": {
+      "title": "Scrape Mode",
+      "type": "string",
+      "description": "What type of products to scrape",
+      "editor": "select",
+      "default": "trending",
+      "prefill": "daily",
+      "enum": [
+        "trending",
+        "daily",
+        "search",
+        "topic"
+      ],
+      "enumTitles": [
+        "Trending Products",
+        "Daily Launches",
+        "Search Products",
+        "By Topic/Category"
+      ]
+    },
+    "searchQuery": {
+      "title": "Search Query",
+      "type": "string",
+      "description": "Search term for finding products (required for search mode)",
+      "editor": "textfield",
+      "example": "AI, productivity, no-code"
+    },
+    "topic": {
+      "title": "Topic",
+      "type": "string",
+      "description": "Topic slug (required for topic mode)",
+      "editor": "textfield",
+      "example": "artificial-intelligence, developer-tools, productivity"
+    },
+    "date": {
+      "title": "Launch Date",
+      "type": "string",
+      "description": "Date for daily launches in YYYY-MM-DD format (defaults to today)",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "example": "2024-01-15"
+    },
+    "maxResults": {
+      "title": "Maximum Results",
+      "type": "integer",
+      "description": "Maximum number of products to scrape",
+      "editor": "number",
+      "default": 50,
+      "prefill": 10,
+      "minimum": 1,
+      "maximum": 500,
+      "unit": "products"
+    }
+  },
+  "required": []
+}

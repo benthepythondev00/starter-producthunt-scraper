@@ -1,0 +1,37 @@
+# Product Hunt Scraper Starter
+
+> Zero-dependency Python and Node.js CLI starter for the Product Hunt Scraper Apify Actor. Reads Product Hunt's public Atom feed and returns one JSON row per launch with product name, tagline, Product Hunt URL, product id, hunter, launch time and trending score.
+
+## Quick facts
+
+- Product: https://apify.com/benthepythondev/producthunt-scraper
+- OpenAPI: https://apify.com/benthepythondev/producthunt-scraper/api/openapi
+- Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~producthunt-scraper/run-sync-get-dataset-items
+- Auth: Authorization: Bearer $APIFY_TOKEN (free token at https://console.apify.com/settings/integrations)
+- Price: Free $0.002 per result ($2.00 per 1,000 results); Bronze $0.0018 ($1.80); Silver $0.0017 ($1.70); Gold $0.0016 ($1.60); Platinum $0.0015 ($1.50); Diamond $0.0014 ($1.40); Actor Start $0.00005 on Free
+- Limits: maxResults 1-500 (Actor default 50, starter default 10); the public feed holds about 50 launches per run
+- Modes: trending, daily (accepts date YYYY-MM-DD), search (searchQuery), topic (topic slug)
+- Derived fields: product_slug parsed from product_hunt_url; launch_date_utc converts launch_date to ISO 8601 UTC; launch_age_hours is the hours between launch_date and scraped_at
+
+## Files
+
+- python/fetch_producthunt.py: Python 3.9+ CLI, zero dependencies
+- node/fetch_producthunt.mjs: Node.js 18+ CLI, zero dependencies
+- examples/sample-input.json: sample input
+- examples/sample-output.json: two real rows from public run Jrx89RRsftiyV1eKi on 2026-12-16
+- skills/producthunt-scraper-starter/SKILL.md: Agent Skill for coding assistants
+- tests/test_starter.py: unit tests
+
+## Example input
+
+{"scrapeMode":"trending","maxResults":2}
+
+## Output fields
+
+name, tagline, url, product_hunt_url, description, upvotes, comments_count, reviews_count, reviews_rating, topics, thumbnail, maker_names, hunter_name, featured, launch_date, product_id, trending_score, scraped_at
+
+The starter adds product_slug, launch_date_utc and launch_age_hours. The public feed does not expose upvotes, comment counts, reviews, topics or makers, so those fields come back with default or empty values.
+
+## Example command
+
+python3 python/fetch_producthunt.py --mode trending --max-results 10 --csv launches.csv
